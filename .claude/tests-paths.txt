@@ -1,0 +1,13 @@
+# O que conta como implementação e o que conta como teste.
+# "<tipo> <glob>", tipo impl ou test; glob de shell contra o caminho relativo à
+# raiz. Um push que toca implementação sem tocar nenhum teste é bloqueado.
+# As entradas test são avaliadas antes das impl.
+
+test apps/api/test/*
+test apps/api/src/*.spec.ts
+test apps/web/src/*.test.ts
+test apps/web/src/*.test.tsx
+test apps/web/src/test/*
+
+impl apps/api/src/*
+impl apps/web/src/*

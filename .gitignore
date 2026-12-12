@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.next/
+coverage/
+.env
+.env.local
+*.log
+.claude/settings.local.json
+.claude/settings.json.docs-bak
+.claude/settings.json.tests-bak
+CLAUDE.local.md
+*.tsbuildinfo
+next-env.d.ts

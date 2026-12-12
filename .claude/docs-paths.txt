@@ -1,0 +1,9 @@
+# Caminhos de implementação que exigem documentação no mesmo commit.
+# Um padrão por linha, glob de shell, casado contra o caminho relativo à raiz.
+# Mantenha a lista estreita (ver .claude/docs/RUNBOOK.md).
+
+apps/api/src/*
+apps/web/src/*
+apps/*/Dockerfile
+docker-compose*.yml
+render.yaml

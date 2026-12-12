@@ -1,0 +1,13 @@
+# e2e-suite-tests: gate=v1
+#
+# Comandos do portão deste repositório, um por linha. Todos precisam terminar
+# com status zero para que o push seja liberado. Cada comando roda a partir da
+# raiz, com stdin em /dev/null.
+#
+# O portão é DIRIGIDO: scripts/test-changed.sh roda, em apps/api e apps/web, os
+# testes alterados e os que alcançam os arquivos alterados em relação ao
+# upstream (jest --findRelatedTests). A suíte integral NÃO entra aqui: é
+# `npm run test:cov`, executada só quando pedida explicitamente.
+
+npm run lint
+bash scripts/test-changed.sh
